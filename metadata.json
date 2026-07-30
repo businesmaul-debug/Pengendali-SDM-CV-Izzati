@@ -1,0 +1,6 @@
+{
+  "name": "Pengendali SDM CV. Izzati",
+  "description": "Aplikasi monitoring dan pengendalian status track record staff CV. Izzati",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
